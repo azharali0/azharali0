@@ -1,4 +1,9 @@
 # 💫 About Me:
+Software Engineer specializing in Agentic AI Systems, Machine Learning/Deep Learning, and Full-Stack Development.
+Proven expertise in building autonomous AI agents using LangChain/LangGraph, developing enterprise applications with Spring Boot,
+and deploying scalable microservices. Strong foundation in computer science fundamentals with 4+ years of professional experience
+across multiple freelance platforms.
+
 🔭AI-powered web applications, AI automation, agentic systems, and full stack development projects using modern technologies.<br>👯 AI agents, AI automation workflows, full stack web apps, SaaS platforms, and real-world AI integration projects.<br>🤝 Scaling AI systems, improving production-grade AI deployments, and exploring advanced agentic architectures.<br>🌱 Advanced AI agent development, LLM-based systems, LangChain ecosystems, and improving full stack scalability.<br>💬 AI automation, AI agents, Machine Learning (Python), Full Stack Development (React, Node.js, MongoDB), chatbots, and AI-powered web apps.<br>⚡ I enjoy turning complex AI concepts into simple, usable web solutions that solve real business problems.<br><br><br><br><br><br><br>
 
 
