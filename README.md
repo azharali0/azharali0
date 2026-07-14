@@ -1,10 +1,14 @@
 # 💫 About Me:
-Software Engineer specializing in Agentic AI Systems, Machine Learning/Deep Learning, and Full-Stack Development.
-Proven expertise in building autonomous AI agents using LangChain/LangGraph, developing enterprise applications with Spring Boot,
-and deploying scalable microservices. Strong foundation in computer science fundamentals with 4+ years of professional experience
-across multiple freelance platforms.
+Software Engineer focused on Full-Stack Development and AI Engineering. I build autonomous AI agents, enterprise-grade backend systems, and production-ready web applications. Most of my work lives at the intersection of LLMs and real software - taking AI from prototype to something that actually runs in the wild.
 
-🔭AI-powered web applications, AI automation, agentic systems, and full stack development projects using modern technologies.<br>👯 AI agents, AI automation workflows, full stack web apps, SaaS platforms, and real-world AI integration projects.<br>🤝 Scaling AI systems, improving production-grade AI deployments, and exploring advanced agentic architectures.<br>🌱 Advanced AI agent development, LLM-based systems, LangChain ecosystems, and improving full stack scalability.<br>💬 AI automation, AI agents, Machine Learning (Python), Full Stack Development (React, Node.js, MongoDB), chatbots, and AI-powered web apps.<br>⚡ I enjoy turning complex AI concepts into simple, usable web solutions that solve real business problems.<br><br><br><br><br><br><br>
+2+ years of freelance experience across Upwork, Fiverr, and PeoplePerHour working with clients on everything from SaaS platforms to agentic automation systems.
+
+🔭 Currently building AI-powered web apps, autonomous agents, and full-stack SaaS products
+👯 Open to collaborating on AI agents, LLM integrations, automation workflows, and full-stack projects
+🤝 Looking for help with scaling production AI systems and advanced agentic architectures
+🌱 Going deeper into LangGraph, multi-agent systems, and LLM evaluation
+💬 Ask me about AI automation, LangChain/LangGraph, RAG pipelines, React, Node.js, Spring Boot, or anything agent-related
+⚡ I like making complex AI ideas feel simple - if it doesn't solve a real problem, it's not worth shipping
 
 
 ## 🌐 Socials:
