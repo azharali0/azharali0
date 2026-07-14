@@ -4,10 +4,15 @@ Software Engineer focused on Full-Stack Development and AI Engineering. I build 
 2+ years of freelance experience across Upwork, Fiverr, and PeoplePerHour working with clients on everything from SaaS platforms to agentic automation systems.
 
 🔭 Currently building AI-powered web apps, autonomous agents, and full-stack SaaS products
+
 👯 Open to collaborating on AI agents, LLM integrations, automation workflows, and full-stack projects
+
 🤝 Looking for help with scaling production AI systems and advanced agentic architectures
+
 🌱 Going deeper into LangGraph, multi-agent systems, and LLM evaluation
+
 💬 Ask me about AI automation, LangChain/LangGraph, RAG pipelines, React, Node.js, Spring Boot, or anything agent-related
+
 ⚡ I like making complex AI ideas feel simple - if it doesn't solve a real problem, it's not worth shipping
 
 
